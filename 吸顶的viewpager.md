@@ -1,0 +1,2 @@
+设计了一个具体吸顶效果的viewpager, 封装了通用的listviewFragment,
+下面是时序图
